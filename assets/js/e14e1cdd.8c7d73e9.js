@@ -1,0 +1,1 @@
+"use strict";(globalThis.webpackChunkmy_docsite=globalThis.webpackChunkmy_docsite||[]).push([[5416],{5387:e=>{e.exports=JSON.parse('{"metadata":{"permalink":"/my-docsite/blog","page":1,"postsPerPage":10,"totalPages":1,"totalCount":4,"blogDescription":"Blog","blogTitle":"Blog"}}')}}]);

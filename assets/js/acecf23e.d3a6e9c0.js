@@ -1,0 +1,1 @@
+"use strict";(globalThis.webpackChunkmy_docsite=globalThis.webpackChunkmy_docsite||[]).push([[1903],{1912:s=>{s.exports=JSON.parse('{"blogBasePath":"/my-docsite/blog","blogTitle":"Blog","authorsListPath":"/my-docsite/blog/authors"}')}}]);
